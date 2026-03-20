@@ -1,0 +1,5 @@
+{
+  "/deck/page": "app/deck/page.js",
+  "/engine/page": "app/engine/page.js",
+  "/nft/page": "app/nft/page.js"
+}

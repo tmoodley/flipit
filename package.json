@@ -1,0 +1,20 @@
+{
+  "name": "cyber-wars",
+  "version": "1.0.0",
+  "description": "Cyber Wars: Bitcoin vs Gold — Strategy Game",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "next": "14",
+    "react": "^18",
+    "react-dom": "^18",
+    "typescript": "^5"
+  }
+}
